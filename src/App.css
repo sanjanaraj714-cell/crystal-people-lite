@@ -1,0 +1,239 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f6fb;
+  color: #17233c;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  height: 78px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #3159c9;
+  color: white;
+  border-radius: 12px;
+  font-size: 23px;
+}
+
+.nav-label {
+  color: #78849a;
+  font-size: 13px;
+}
+
+.login-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  padding: 65px 8%;
+}
+
+.welcome-section {
+  max-width: 480px;
+}
+
+.eyebrow,
+.welcome-tag {
+  color: #3159c9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.welcome-section h1 {
+  font-size: 51px;
+  line-height: 1.2;
+  margin: 22px 0;
+  color: #182744;
+}
+
+.welcome-section h1 span {
+  color: #3159c9;
+}
+
+.welcome-section > p {
+  color: #718096;
+  line-height: 1.8;
+  font-size: 15px;
+  max-width: 420px;
+}
+
+.feature-list {
+  margin-top: 30px;
+  display: grid;
+  gap: 17px;
+  color: #42516b;
+  font-size: 14px;
+}
+
+.feature-list div::first-letter {
+  color: #21966d;
+}
+
+.login-card {
+  width: 420px;
+  background: white;
+  padding: 38px;
+  border-radius: 18px;
+  box-shadow: 0 12px 45px rgba(30, 50, 90, 0.09);
+}
+
+.card-heading h2 {
+  font-size: 25px;
+  margin: 12px 0 8px;
+}
+
+.card-heading p {
+  color: #8993a5;
+  font-size: 13px;
+}
+
+.role-selector {
+  display: flex;
+  background: #f1f4fa;
+  padding: 5px;
+  border-radius: 9px;
+  margin: 27px 0;
+}
+
+.role {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  background: transparent;
+  color: #65738b;
+  font-weight: 600;
+}
+
+.role.active {
+  background: #3159c9;
+  color: white;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 13px 0 8px;
+}
+
+.login-card input {
+  padding: 13px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #3159c9;
+}
+
+.login-button {
+  margin-top: 25px;
+  background: #3159c9;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background: #2345a5;
+}
+
+.message {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #3159c9;
+  line-height: 1.5;
+}
+
+.demo-note {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: #929caf;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #8993a5;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .login-section {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .welcome-section {
+    text-align: center;
+  }
+
+  .welcome-section > p {
+    margin: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .login-section {
+    padding: 35px 18px;
+  }
+
+  .welcome-section h1 {
+    font-size: 38px;
+  }
+
+  .nav-label {
+    display: none;
+  }
+}
